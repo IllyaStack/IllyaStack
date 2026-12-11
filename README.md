@@ -1,33 +1,70 @@
-# Hi, I'm Illia Sobotovych
 
-**Software / full-stack developer based in Austria.** I build user-facing applications, integrate frontend interfaces with backend services, and enjoy turning technical ideas into working products.
+# Illia Sobotovych
 
-I completed the **Software Development programme at IT STEP Computer Academy (2022–2026)** and run **[Site For You](https://siteforyou.at)**, an independent web-development business focused on websites for small businesses. I also developed the complete frontend of **SMarket**, contributed to its backend microservices, and temporarily led the diploma-project team for approximately one month.
+**Software Developer | Vienna, Austria**
 
-### What I work with
+Software Development graduate of IT STEP Computer Academy (2022–2026) and founder of [Site For You](https://siteforyou.at).
 
-- **Frontend:** React, TypeScript, JavaScript, Tailwind CSS, Zustand, TanStack Query, Vite, HTML5, CSS3
-- **Backend & data:** Python, Flask, Django, SQL, C#, .NET, ASP.NET Core, REST APIs
-- **Programming & tools:** C++, Java, Git, Docker, Supabase, Cloudflare, Microsoft Azure
-- **Software engineering:** Object-oriented programming, software architecture, design patterns, UML, microservices and API integration
-- **Additional knowledge:** React Native, Go and Rust (basic experience), blockchain fundamentals and Python-based blockchain development
+I work primarily with TypeScript, Python and C#, with experience across web development, backend systems, cloud services, mobile applications, blockchain and game development.
 
-### Selected projects
+[Website](https://siteforyou.at) · [Email](mailto:sobotovychillya@gmail.com) · [Repositories](https://github.com/IllyaStack?tab=repositories)
 
-| Project | What it demonstrates |
-| --- | --- |
-| **[SMarket](https://github.com/ItStepDiplomaTeam1/smarket)** | Team diploma project: developed the complete React/TypeScript frontend, implemented selected backend microservices, and made integration changes. Temporarily led the project team for ~1 month. [My contribution](docs/SMARKET_PERSONAL_CASE_STUDY.md). |
-| **[H11 ordering demo](https://github.com/IllyaStack/H11-demo)** | Restaurant ordering prototype with Supabase, realtime kitchen workflow and Stripe integration architecture. |
-| **[HairNails demo](https://github.com/IllyaStack/HairNails-demo)** | Salon website concept with Treatwell booking links and automated price-data updates. |
-| **[Site For You](https://github.com/IllyaStack/SITE-FOR-YOU)** | My own business website, including interactive package selection and an enquiry flow. |
+---
 
-More website concepts: [Little Stage](https://github.com/IllyaStack/little-stage-demo) · [Blakolmer](https://github.com/IllyaStack/Blakolmer) · [LOZ redesign](https://github.com/IllyaStack/loz-redesign-demo)
+## Technical skills
 
-### Open to opportunities
+### Languages
 
-I'm interested in **fully remote software-development work from Austria, 10–20 hours per week**, either as a part-time employee or through a B2B contract.
+TypeScript · JavaScript · Python · C# · C++ · Java · Go · Rust · Solidity · SQL
 
-- **Portfolio / business:** https://siteforyou.at
+### Frameworks, libraries & platforms
+
+| Ecosystem | Technologies |
+| :--- | :--- |
+| **JavaScript / TypeScript** | React, React Native, Expo, Vite, Tailwind CSS, Zustand, TanStack Query, Recharts, Prisma, HTML5, CSS3 |
+| **Python** | Django, Django REST Framework, Flask, FastAPI, SQLAlchemy, OpenCV, SpeechRecognition, PyMuPDF |
+| **C# / .NET** | ASP.NET Core, MVC, Razor, Windows Forms, Unity, Azure SDK |
+| **Blockchain & Web3** | Ethereum, Hardhat, Truffle, ethers.js, MetaMask |
+| **AI integration** | LLM APIs, OpenRouter, Hugging Face |
+| **Databases** | SQLite, Supabase |
+| **Infrastructure & tools** | Git, GitHub, Docker, Microsoft Azure, Azure Blob Storage, Cloudflare |
+
+### Software engineering
+
+Object-oriented programming, software architecture, design patterns, UML, microservices, REST APIs, asynchronous programming, multithreading and TCP/UDP networking.
+
+---
+
+## Selected projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [SMarket](https://github.com/ItStepDiplomaTeam1/smarket) | Team diploma project. Developed the frontend, contributed to backend microservices and temporarily led the development team. | React, TypeScript, Python |
+| [Finance Dashboard](https://github.com/IllyaStack/Finance-Dashboard) | Personal finance management and data visualization. | React, TypeScript |
+| [AI-Resume-App](https://github.com/IllyaStack/AI-Resume-App) | AI-assisted resume optimization and document generation. | Python, FastAPI |
+| [BlobStorageAPI](https://github.com/IllyaStack/BlobStorageAPI) | REST API for managing files in Azure Blob Storage. | C#, ASP.NET Core, Azure |
+| [ScholarChain](https://github.com/IllyaStack/ScholarChain) | Decentralized scholarship platform prototype. | Solidity, React, Ethereum |
+| [The Long Travel](https://github.com/IllyaStack/The-Long-Travel) | 2D survival game with inventory, crafting and biome mechanics. | C#, Unity |
+
+More projects are available in my [repositories](https://github.com/IllyaStack?tab=repositories).
+
+## Academic archive
+
+[ITSTEP-Archive](https://github.com/IllyaStack/ITSTEP-Archive) contains coursework, practical assignments and experimental projects from my software development education.
+
+Several archived projects are being revisited and improved as part of my ongoing development work.
+
+## Independent work
+
+I run [Site For You](https://siteforyou.at), an independent web development business focused on websites and digital solutions for small businesses.
+
+---
+
+## Contact & availability
+
+- **Location:** Vienna, Austria
+- **Availability:** Remote, part-time or B2B contract work (10–20 hours/week)
 - **Email:** [sobotovychillya@gmail.com](mailto:sobotovychillya@gmail.com)
-- **Languages:** Ukrainian (native), German (C1), English (B2–C1), Russian (C2)
+- **Website:** [siteforyou.at](https://siteforyou.at)
 
+**Languages:** Ukrainian (native), German (C1), English (B2–C1), Russian (C2).
