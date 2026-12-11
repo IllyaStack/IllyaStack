@@ -14,6 +14,7 @@ I work primarily with TypeScript, Python and C#, with experience across web deve
 ## Technical skills
 
 ### Languages
+![Languages](https://skillicons.dev/icons?i=ts,js,py,cs,cpp,java,go,rust,solidity)
 
 TypeScript · JavaScript · Python · C# · C++ · Java · Go · Rust · Solidity · SQL
 
