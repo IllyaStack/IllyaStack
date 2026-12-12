@@ -28,7 +28,7 @@ TypeScript · JavaScript · Python · C# · C++ · Java · Go · Rust · Solidit
 | **Blockchain & Web3** | Ethereum, Hardhat, Truffle, ethers.js, MetaMask |
 | **AI integration** | LLM APIs, OpenRouter, Hugging Face |
 | **Databases** | SQLite, Supabase |
-| **Infrastructure & tools** | Git, GitHub, Docker, Microsoft Azure, Azure Blob Storage, Cloudflare |
+| **Infrastructure & tools** | Git, GitHub, Docker, Kubernetes, Minikube, Microsoft Azure, Azure Blob Storage, Cloudflare |
 
 ### Software engineering
 
@@ -41,11 +41,17 @@ Object-oriented programming, software architecture, design patterns, UML, micros
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | [SMarket](https://github.com/ItStepDiplomaTeam1/smarket) | Team diploma project. Developed the frontend, contributed to backend microservices and temporarily led the development team. | React, TypeScript, Python |
-| [Finance Dashboard](https://github.com/IllyaStack/Finance-Dashboard) | Personal finance management and data visualization. | React, TypeScript |
-| [AI-Resume-App](https://github.com/IllyaStack/AI-Resume-App) | AI-assisted resume optimization and document generation. | Python, FastAPI |
+| [NewsPortal](https://github.com/IllyaStack/NewsPortal) | Individually developed news portal with authentication, database integration and cloud-based image storage. | C#, ASP.NET Core, EF Core, SQL Server, Azure |
+| [Feane](https://github.com/IllyaStack/Feane) | Team-developed restaurant ordering system with user accounts, shopping cart, order processing and automated tests. | Django, DRF, PostgreSQL, JavaScript |
+| [The Long Travel](https://github.com/IllyaStack/The-Long-Travel) | 2D survival game with biomes, inventory, resource gathering and crafting. | C#, Unity |
+| [AI Resume App](https://github.com/IllyaStack/AI-Resume-App) | AI-assisted resume optimization and document generation prototype. | Python, FastAPI, OpenRouter |
 | [BlobStorageAPI](https://github.com/IllyaStack/BlobStorageAPI) | REST API for managing files in Azure Blob Storage. | C#, ASP.NET Core, Azure |
 | [ScholarChain](https://github.com/IllyaStack/ScholarChain) | Decentralized scholarship platform prototype. | Solidity, React, Ethereum |
-| [The Long Travel](https://github.com/IllyaStack/The-Long-Travel) | 2D survival game with inventory, crafting and biome mechanics. | C#, Unity |
+| [EFood](https://github.com/IllyaStack/EFood-Landing-Page) | Food delivery landing page built without frontend frameworks. | HTML, CSS |
+| [Typewriter](https://github.com/IllyaStack/Typewriter) | Keyboard-based typing practice application. | Python |
+| [Finance Dashboard](https://github.com/IllyaStack/Finance-Dashboard) | Personal finance management application currently under development. | React, TypeScript |
+
+[View all repositories](https://github.com/IllyaStack?tab=repositories)
 
 More projects are available in my [repositories](https://github.com/IllyaStack?tab=repositories).
 
