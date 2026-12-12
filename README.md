@@ -59,8 +59,6 @@ programming, multithreading and TCP/UDP networking.
 
 [View all repositories](https://github.com/IllyaStack?tab=repositories)
 
-More projects are available in my [repositories](https://github.com/IllyaStack?tab=repositories).
-
 ## Academic archive
 
 [ITSTEP-Archive](https://github.com/IllyaStack/ITSTEP-Archive) contains coursework, practical assignments and experimental projects from my software development education.
