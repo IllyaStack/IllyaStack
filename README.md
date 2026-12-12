@@ -33,7 +33,10 @@ TypeScript · JavaScript · Python · C# · C++ · Java · Go · Rust · Solidit
 
 ### Software engineering
 
-Object-oriented programming, software architecture, design patterns, UML, microservices, REST APIs, asynchronous programming, multithreading and TCP/UDP networking.
+Object-oriented programming, software architecture, design patterns,
+UML, data structures, algorithms, generics, memory and resource
+management, serialization, microservices, REST APIs, asynchronous
+programming, multithreading and TCP/UDP networking.
 
 ---
 
