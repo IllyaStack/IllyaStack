@@ -25,6 +25,7 @@ TypeScript · JavaScript · Python · C# · C++ · Java · Go · Rust · Solidit
 | **JavaScript / TypeScript** | React, React Native, Expo, Vite, Tailwind CSS, Zustand, TanStack Query, Recharts, Prisma, HTML5, CSS3 |
 | **Python** | Django, Django REST Framework, Flask, FastAPI, SQLAlchemy, OpenCV, SpeechRecognition, PyMuPDF |
 | **C# / .NET** | ASP.NET Core, MVC, Razor, Entity Framework Core, ASP.NET Identity, Windows Forms, Unity, Azure SDK |
+| **C++** | STL, C++ Templates, C++/CLI |
 | **Blockchain & Web3** | Ethereum, Hardhat, Truffle, ethers.js, MetaMask |
 | **AI integration** | LLM APIs, OpenRouter, Hugging Face |
 | **Databases** | PostgreSQL, SQL Server, SQLite, Supabase |
