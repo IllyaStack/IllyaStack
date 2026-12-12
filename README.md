@@ -46,14 +46,16 @@ programming, multithreading and TCP/UDP networking.
 | :--- | :--- | :--- |
 | [SMarket](https://github.com/ItStepDiplomaTeam1/smarket) | Team diploma project. Developed the frontend, contributed to backend microservices and temporarily led the development team. | React, TypeScript, Python |
 | [NewsPortal](https://github.com/IllyaStack/NewsPortal) | Individually developed news portal with authentication, database integration and cloud-based image storage. | C#, ASP.NET Core, EF Core, SQL Server, Azure |
-| [Feane](https://github.com/IllyaStack/Feane) | Team-developed restaurant ordering system with user accounts, shopping cart, order processing and automated tests. | Django, DRF, PostgreSQL, JavaScript |
-| [The Long Travel](https://github.com/IllyaStack/The-Long-Travel) | 2D survival game with biomes, inventory, resource gathering and crafting. | C#, Unity |
+| [Feane](https://github.com/IllyaStack/Feane) | Collaborative restaurant ordering system with REST APIs, shopping cart, order processing and automated tests. | Python, Django, DRF, PostgreSQL |
+| [SPC](https://github.com/IllyaStack/SPC) | Commissioned legacy application for numerical data processing and experimental market forecasting. | C++, C++/CLI, Windows Forms |
 | [AI Resume App](https://github.com/IllyaStack/AI-Resume-App) | AI-assisted resume optimization and document generation prototype. | Python, FastAPI, OpenRouter |
+| [The Long Travel](https://github.com/IllyaStack/The-Long-Travel) | 2D survival game with biomes, resource gathering, inventory and crafting. | C#, Unity |
 | [BlobStorageAPI](https://github.com/IllyaStack/BlobStorageAPI) | REST API for managing files in Azure Blob Storage. | C#, ASP.NET Core, Azure |
 | [ScholarChain](https://github.com/IllyaStack/ScholarChain) | Decentralized scholarship platform prototype. | Solidity, React, Ethereum |
-| [EFood](https://github.com/IllyaStack/EFood-Landing-Page) | Food delivery landing page built without frontend frameworks. | HTML, CSS |
-| [Typewriter](https://github.com/IllyaStack/Typewriter) | Keyboard-based typing practice application. | Python |
-| [Finance Dashboard](https://github.com/IllyaStack/Finance-Dashboard) | Personal finance management application currently under development. | React, TypeScript |
+| [Finance Dashboard](https://github.com/IllyaStack/Finance-Dashboard) | Personal finance management and data visualization application under development. | React, TypeScript |
+| [EFood](https://github.com/IllyaStack/EFood-Landing-Page) | Food delivery landing page built from scratch without frontend frameworks. | HTML, CSS |
+| [Word Frequency Analyzer](https://github.com/IllyaStack/Word-Frequency-Analyzer) | Text analysis, word frequency counting, sorting and file export. | C#, .NET, LINQ |
+| [SongSaver](https://github.com/IllyaStack/SongSaver) | Music idea management prototype for organizing song metadata. | Python |
 
 [View all repositories](https://github.com/IllyaStack?tab=repositories)
 
